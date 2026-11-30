@@ -17,11 +17,15 @@ On a small app it takes a few minutes. You don't need to know how to code or any
 
 You don't need to install anything. You copy one page of instructions and paste it into one of the tools below.
 
-Before you start:
-- The review only reads your project. In Lovable, Bolt and Cursor it runs in a mode that only reads or chats; if it finds itself in a mode that could change your app, it stops and asks you to switch. In Claude Code, the plugin reads your project and asks before saving the report.
-- **If you have a Build Brief** (from [Build Brief](https://github.com/discovery-to-delivery-katmoo/build-brief)), paste it in the same message, after the instructions (in Claude Code, keep it in your project). UX Check then knows who your users are and what matters most to them.
-- **Screenshots help but aren't needed.** If your tool lets you attach images, add up to 10 screenshots of your main screens, taken on a phone if most of your users will be on one.
-- If you don't give it a Build Brief, it will ask you **one** question: whether it has picked the right main tasks. Reply "yes", or correct its list.
+**What you paste, all in one message:**
+
+1. **The instructions.** Always. It's a page of plain text: each tool's section below has the link to it.
+2. **Your Build Brief, if you have one.** That's the brief the free [Build Brief](https://github.com/discovery-to-delivery-katmoo/build-brief) tool wrote for you. Paste it under the instructions, so UX Check knows who your users are and what matters most to them. No Build Brief? Skip this; UX Check will ask you **one** question instead: whether it has picked the right main tasks. Reply "yes", or correct its list.
+3. **Screenshots, if you like.** They help but aren't needed. If your tool lets you attach images, add up to 10 screenshots of your main screens, taken on a phone if most of your users will be on one.
+
+There's nothing else to upload, except in the Claude chat (see its section).
+
+The review only reads your project. In Lovable, Bolt and Cursor it runs in a mode that only reads or chats; if it finds itself in a mode that could change your app, it stops and asks you to switch. In Claude Code, the plugin reads your project and asks before saving the report.
 
 ### Lovable
 
@@ -29,21 +33,21 @@ Before you start:
 2. Switch the chat to **Chat** mode. Click the mode picker next to the message box and choose **Chat** ("Ask anything, explore ideas"). Not Build, and not Plan.
 3. Open the [Lovable instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/lovable.md). A page of plain text opens.
 4. Copy all of it: press **Ctrl+A**, then **Ctrl+C** (on a Mac, **Cmd+A**, then **Cmd+C**).
-5. Go back to Lovable, click in the message box, paste (**Ctrl+V** or **Cmd+V**), add your Build Brief or screenshots if you have them, and press **Enter**.
+5. Go back to Lovable, click in the message box, paste (**Ctrl+V** or **Cmd+V**), then add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
 ### Bolt
 
 1. Open your project in Bolt.
 2. Click **Plan** next to the message box so it turns blue. In older versions of Bolt this is called **Discussion** mode. It can't change your code.
 3. Open the [Bolt instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/bolt.md) and copy all of it (**Ctrl+A**, then **Ctrl+C**; on a Mac, **Cmd+A**, then **Cmd+C**).
-4. Paste it into Bolt's message box, add your Build Brief or screenshots if you have them, and press **Enter**.
+4. Paste it into Bolt's message box, then add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
 ### Cursor
 
 1. Open your project in Cursor.
 2. Start a new chat (**Ctrl+I**, or **Cmd+I** on a Mac).
 3. Before you type anything, click the mode menu at the top of the chat (it usually says **Agent**) and choose **Ask**.
-4. Open the [Cursor instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/cursor.md), copy all of it, paste it into the chat, add your Build Brief or screenshots if you have them, and press **Enter**.
+4. Open the [Cursor instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/cursor.md), copy all of it, paste it into the chat, then add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
 ### Any other builder
 
@@ -51,7 +55,7 @@ Most AI app builders, such as Replit, v0, Windsurf or Base44, have a chat that c
 
 1. Open your project in your builder.
 2. If its chat has a mode that only plans, asks or discusses, switch to it. If you can't find one, carry on: UX Check tells the builder not to change anything, and to stop and ask you if it could.
-3. Open the [instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/other.md), copy all of it, paste it into your builder's chat and press **Enter**.
+3. Open the [instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/other.md), copy all of it, paste it into your builder's chat, add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
 These builders haven't been tested. If yours can't see your project's files, use the Claude chat instead.
 
@@ -85,7 +89,7 @@ Claude reads your latest version every time you run it. If Claude says it can't 
 3. Unzip the project (double-click it). Show hidden files (on a Mac, press **Cmd+Shift+.** in Finder; on Windows, choose **View**, then **Show**, then **Hidden items**). Delete every file whose name starts with `.env`: they can hold keys to your app's services, and UX Check doesn't need them. If there's a folder called `node_modules`, delete it too, so the zip is small enough to upload. Then zip the folder again (on a Mac, right-click it and choose **Compress**; on Windows, right-click it and choose **Send to**, then **Compressed folder**).
 4. Start a new chat in Claude.
 5. Click the **+** at the bottom left of the message box and upload the zip file, plus any screenshots.
-6. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box and press **Enter**.
+6. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box, add your Build Brief if you have one (see "What you paste"), and press **Enter**.
 
 Other AI chats, such as ChatGPT or Gemini, can read projects from GitHub on some plans, but UX Check hasn't been tested with them.
 
