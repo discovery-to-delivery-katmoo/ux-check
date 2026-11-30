@@ -47,7 +47,17 @@ Before you start:
 
 ### Claude
 
-The Claude chat at claude.ai or in the Claude app. It works for an app made with any tool, because you upload your project as a zip file.
+The Claude chat at claude.ai or in the Claude app. It works for an app made with any tool: you give Claude your project from GitHub or as a zip file.
+
+**From GitHub (easiest, if your project is on GitHub).** Lovable and Bolt can each connect a project to GitHub with their GitHub button; you'll need a free GitHub account.
+
+1. In Claude, go to **Customize**, then **Connectors**, select **GitHub Integration** and click **Connect**. You only do this once.
+2. Start a new chat. Click the **+** at the lower left of the message box, choose **Add from GitHub**, pick your project and click **Add repository**.
+3. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box, add screenshots if you have them, and press **Enter**.
+
+Claude reads the latest version of your project each time. If Claude says it can't see your project's files, use a zip instead.
+
+**As a zip file (for GitLab, Bitbucket, or a project with no online copy).**
 
 1. In Claude, open **Settings**, then **Capabilities**, and switch on code execution and file creation. Claude needs this to open zip files.
 2. Download your project as a zip file:
@@ -55,7 +65,7 @@ The Claude chat at claude.ai or in the Claude app. It works for an app made with
    - **Lovable, free plan:** connect your project to GitHub (the GitHub button at the top of Lovable; you'll need a free GitHub account), open the project on github.com, click the green **Code** button and choose **Download ZIP**.
    - **Bolt:** click your project's name at the top left, then **Export**, then **Download**.
    - **Any other builder:** look for **Export** or **Download** in its menus. If a developer built it, ask them for the project as a zip file.
-3. Open the zip and delete any file called `.env`, if there is one. It can hold keys to your app's services, and UX Check doesn't need it.
+3. Unzip the project (double-click it). Show hidden files (on a Mac, press **Cmd+Shift+.** in Finder; on Windows, choose **View**, then **Show**, then **Hidden items**). Delete every file whose name starts with `.env`: they can hold keys to your app's services, and UX Check doesn't need them. If there's a folder called `node_modules`, delete it too, so the zip is small enough to upload. Then zip the folder again (on a Mac, right-click it and choose **Compress**; on Windows, right-click it and choose **Send to**, then **Compressed folder**).
 4. Start a new chat in Claude.
 5. Click the **+** at the bottom left of the message box and upload the zip file, plus any screenshots.
 6. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box and press **Enter**.
