@@ -2,7 +2,7 @@
 
 See your app the way a first-time user does.
 
-A free UX review for apps built with AI tools such as Lovable, Bolt or Cursor, or built any other way. UX means how easy your app is to understand and use. Your AI assistant reads your project and goes through each main task screen by screen, as your users would meet it. It tells you in plain words where people might get stuck, get confused or give up, with a ready-made prompt to fix each bigger problem and a one-line fix for small ones. It doesn't change your app.
+A free UX review for apps built with AI tools such as Lovable, Bolt or Cursor, or built any other way. UX means how easy your app is to understand and use. It reads your project and goes through each main task screen by screen, as your users would meet it. It tells you in plain words where people might get stuck, get confused or give up, with a ready-made prompt to fix each bigger problem and a one-line fix for small ones. It doesn't change your app.
 
 On a small app it takes a few minutes. You don't need to know how to code or anything about design, and it's free. It runs in your own AI tool, so it uses that tool's normal allowance.
 
@@ -27,6 +27,8 @@ There's nothing else to upload, except in the Claude chat (see its section).
 
 The review only reads your project. In Lovable, Bolt and Cursor it runs in a mode that only reads or chats; if it finds itself in a mode that could change your app, it stops and asks you to switch. In Claude Code, the plugin reads your project and asks before saving the report.
 
+Jump to your tool: [Lovable](#lovable), [Bolt](#bolt), [Cursor](#cursor), [Any other builder](#any-other-builder), [Claude chat](#claude-chat-claudeai), [Claude Code](#claude-code).
+
 ### Lovable
 
 1. Open your project in Lovable.
@@ -46,7 +48,7 @@ The review only reads your project. In Lovable, Bolt and Cursor it runs in a mod
 
 1. Open your project in Cursor.
 2. Start a new chat (**Ctrl+I**, or **Cmd+I** on a Mac).
-3. Before you type anything, click the mode menu at the top of the chat (it usually says **Agent**) and choose **Ask**.
+3. Before you type anything, click the mode menu in the message box (it usually says **Agent**) and choose **Ask**. Do this in a new chat rather than switching halfway through one, because Cursor doesn't always pick up a change of mode mid-chat.
 4. Open the [Cursor instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/cursor.md), copy all of it, paste it into the chat, then add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
 ### Any other builder
@@ -55,43 +57,13 @@ Most AI app builders, such as Replit, v0, Windsurf or Base44, have a chat that c
 
 1. Open your project in your builder.
 2. If its chat has a mode that only plans, asks or discusses, switch to it. If you can't find one, carry on: UX Check tells the builder not to change anything, and to stop and ask you if it could.
-3. Open the [instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/other.md), copy all of it, paste it into your builder's chat, add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
+3. Open the [instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/other.md). A page of plain text opens. Copy all of it, paste it into your builder's chat, add your Build Brief and screenshots if you have them (see "What you paste"), and press **Enter**.
 
-These builders haven't been tested. If yours can't see your project's files, use the Claude chat instead.
+These builders haven't been tested. After you press **Enter**, it should start by naming your app's screens or parts. If it says it can't see your files, or names things your app doesn't have, use the Claude chat instead.
 
-### Claude
+### Claude chat (claude.ai)
 
-The Claude chat at claude.ai or in the Claude app. Use it only if your builder has no chat that can see your project, or a developer built your app. 
-
-**Why you have to connect your project first.** In your builder, UX Check runs where your project already is. The Claude chat is separate and can't see inside your builder, so you have to give it your project. There are two ways:
-
-- **Link it from GitHub (best).** GitHub is a free website that keeps a copy of your project's code. Once your project is on GitHub, Claude reads it straight from there, so it always sees your latest version.
-- **Upload a zip file.** A zip is one file holding a copy of your project. Use it if your project isn't on GitHub, for example if it's on GitLab or Bitbucket, which Claude can't link to. A zip doesn't update, so make a fresh one each time.
-
-**Way 1: link it from GitHub**
-
-If your project isn't on GitHub yet: in Lovable, click the **GitHub** button at the top and follow the steps (you'll need a free GitHub account). In Bolt or another builder, look for GitHub in its menus or settings. If a developer built your app, ask them whether it's on GitHub.
-
-1. In Claude, go to **Customize**, then **Connectors**, select **GitHub Integration** and click **Connect**. You only do this once.
-2. Start a new chat. Click the **+** at the lower left of the message box, choose **Add from GitHub**, pick your project and click **Add repository**.
-3. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box, add screenshots if you have them, and press **Enter**.
-
-Claude reads your latest version every time you run it. If Claude says it can't see your project's files, use a zip instead.
-
-**Way 2: upload a zip file**
-
-1. In Claude, open **Settings**, then **Capabilities**, and switch on code execution and file creation. Claude needs this to open zip files.
-2. Download your project as a zip file:
-   - **Lovable, paid plans:** open the **Code** tab and click **Download codebase** at the bottom of the file list.
-   - **Lovable, free plan:** downloading isn't available, so use Way 1 instead.
-   - **Bolt:** click your project's name at the top left, then **Export**, then **Download**.
-   - **Any other builder:** look for **Export** or **Download** in its menus. If a developer built it, ask them for the project as a zip file.
-3. Unzip the project (double-click it). Show hidden files (on a Mac, press **Cmd+Shift+.** in Finder; on Windows, choose **View**, then **Show**, then **Hidden items**). Delete every file whose name starts with `.env`: they can hold keys to your app's services, and UX Check doesn't need them. If there's a folder called `node_modules`, delete it too, so the zip is small enough to upload. Then zip the folder again (on a Mac, right-click it and choose **Compress**; on Windows, right-click it and choose **Send to**, then **Compressed folder**).
-4. Start a new chat in Claude.
-5. Click the **+** at the bottom left of the message box and upload the zip file, plus any screenshots.
-6. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/ux-check/main/start/claude-chat.md), copy all of it, paste it into the message box, add your Build Brief if you have one (see "What you paste"), and press **Enter**.
-
-Other AI chats, such as ChatGPT or Gemini, can read projects from GitHub on some plans, but UX Check hasn't been tested with them.
+Use this only if your builder has no chat that can see your project, or a developer built your app. The Claude chat can't see inside your builder, so you first give it your project, from GitHub or as a zip file. Follow the [step-by-step guide for the Claude chat](docs/claude-chat.md).
 
 ### Claude Code
 
@@ -113,11 +85,11 @@ Claude Code will ask to create one new file, `ux-check-report.md`, with the repo
 
 ### What happens next
 
-1. The assistant says it will only read your project, then lists your screens and the main tasks. If you didn't give it a Build Brief, it asks you once whether those tasks are right.
+1. It first says it will only read your project, then lists your screens and the main tasks. If you didn't give it a Build Brief, it asks you once whether those tasks are right.
 2. On a big app it can take 10 minutes or more.
 3. The report appears in the chat. Its first line says how much it found and where to start. The last line says "Report complete (8 of 8 parts)". If you don't see it, type **continue**.
 4. **Save the report:** copy it into a document of your own.
-5. **To fix something:** switch your tool back to its normal mode (Build in Lovable and Bolt, Agent in Cursor). Copy one fix prompt from the report, paste it and send it. Do one fix at a time, then try the task in your app as the report describes. If you ran the review in Claude, paste fixes into the tool you build with. In Claude Code, paste them into a new, normal chat.
+5. **To fix something:** switch your tool back to its normal mode (in Lovable, choose **Build**; in Bolt, switch **Plan** off; in Cursor, choose **Agent**). Copy one fix prompt from the report, paste it and send it. Do one fix at a time, then try the task in your app as the report describes. If you ran the review in Claude, paste fixes into the tool you build with. In Claude Code, paste them into a new, normal chat.
 6. **If something in the report doesn't make sense,** paste that part back into the same chat and ask "explain this in plain words".
 
 If it stops partway, for example because you hit your tool's usage limit, wait until the limit resets and type **continue**.
@@ -155,6 +127,10 @@ The tool suggests which group each problem belongs in. Which ones to fix first i
 - It can't measure speed, judge colour contrast fully, or test with a real screen reader. The report lists what it couldn't check.
 - It doesn't check security. For that, use [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check).
 - It doesn't change your app. The only thing it may add is the report file, in Claude Code, and only if you say yes. Fixes are prompts you choose to paste.
+
+## Works with the other checks
+
+[Safety Net](https://github.com/discovery-to-delivery-katmoo/safety-net) checks that changes don't break what already works. [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) checks that people can understand and use your app. [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check) checks who can get into your app and its data. All three only read your project.
 
 ## Part of Discovery to Delivery
 
