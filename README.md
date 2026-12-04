@@ -144,6 +144,6 @@ UX Check doesn't collect, store or send anything. It runs inside the AI tool you
 
 ## About
 
-Made by Kat Moore. Version 0.1.5, November 2026. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Made by Kat Moore. Version 0.1.6, December 2026. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 You can use it for free on your own apps, and on apps you build or fix for clients, including as part of paid work. You can share and adapt it, with credit. What you can't do is sell it, or sell reviews or reports made with it as your own product or service. Licence: [CC BY-NC 4.0](LICENSE), with this added permission from Kat Moore.
