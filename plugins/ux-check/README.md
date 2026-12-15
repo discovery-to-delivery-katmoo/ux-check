@@ -106,6 +106,14 @@ Each problem says who it affects and which task, what they experience, how to se
 
 The tool suggests which group each problem belongs in. Which ones to fix first is your call: you know your users best. The report ends with a short note that choosing what to fix is a product decision, where an experienced product lead can help.
 
+## Example prompts
+
+Paste the instructions, then one of these under them. In Claude Code, type the same after `/ux-check:run`.
+
+- **A first review:** `Review my app. Most of my users are on phones.`
+- **With your Build Brief:** `Here's my Build Brief, so you know who my users are:` and paste it below.
+- **With screenshots:** `I've attached 6 screenshots of my main screens, taken on my phone.`
+
 ## What it checks
 
 - U1 · People and things: who uses the app and what they work with
@@ -130,7 +138,7 @@ The tool suggests which group each problem belongs in. Which ones to fix first i
 
 ## Works with the other checks
 
-[Safety Net](https://github.com/discovery-to-delivery-katmoo/safety-net) checks that changes don't break what already works. [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) checks that people can understand and use your app. [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check) checks who can get into your app and its data. All three only read your project.
+[Safety Net Tests](https://github.com/discovery-to-delivery-katmoo/safety-net-tests) checks that changes don't break what already works. [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) checks that people can understand and use your app. [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check) checks who can get into your app and its data. All three only read your project.
 
 ## Part of Discovery to Delivery
 
@@ -144,6 +152,6 @@ UX Check doesn't collect, store or send anything. It runs inside the AI tool you
 
 ## About
 
-Made by Kat Moore. Version 0.1.6, December 2026. See [CHANGELOG.md](https://github.com/discovery-to-delivery-katmoo/ux-check/blob/main/CHANGELOG.md) for what changed.
+Made by Kat Moore. Version 0.1.7, December 2026. See [CHANGELOG.md](https://github.com/discovery-to-delivery-katmoo/ux-check/blob/main/CHANGELOG.md) for what changed.
 
 You can use it for free on your own apps, and on apps you build or fix for clients, including as part of paid work. You can share and adapt it, with credit. What you can't do is sell it, or sell reviews or reports made with it as your own product or service. Licence: [CC BY-NC 4.0](https://github.com/discovery-to-delivery-katmoo/ux-check/blob/main/LICENSE), with this added permission from Kat Moore.

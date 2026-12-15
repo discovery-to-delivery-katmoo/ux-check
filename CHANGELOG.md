@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 (15 Dec 2026)
+
+- README: example prompts to help you get started.
+- Safety Net is now called Safety Net Tests; links updated.
+
 ## 0.1.6 (5 Dec 2026)
 
 - When there's no Build Brief, the opening question also suggests what each type of person needs most, so the "does each person get what they came for" check (U11) can run. Still one question; skipped when a Build Brief gives the needs.
