@@ -103,7 +103,7 @@ for (const rel of shipped) {
 
 // The skill pre-approves only reading tools (directory rule for unverified organisations).
 const skill = read("plugins/ux-check/skills/run/SKILL.md");
-check(/^allowed-tools: Read, Grep, Glob$/m.test(skill), "SKILL.md allowed-tools must be exactly Read, Grep, Glob");
+check(!/^allowed-tools:/m.test(skill), "SKILL.md must not pre-approve tools (no allowed-tools line)");
 
 // The README says accessibility covers only the basics.
 check(/only the basics|basics only/i.test(read("README.md")), "README must say accessibility covers only the basics");

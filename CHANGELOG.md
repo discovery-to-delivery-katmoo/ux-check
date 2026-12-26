@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (26 Dec 2026)
+
+- The skill no longer pre-approves any tools. Claude Code now asks before reading your files, too. Editing, running commands and web access stay blocked.
+
 ## 0.1.7 (15 Dec 2026)
 
 - README: example prompts to help you get started.

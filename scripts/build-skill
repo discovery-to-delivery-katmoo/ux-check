@@ -15,7 +15,6 @@ const skillFrontmatter = [
   "---",
   "name: run",
   "description: UX Check. A read-only UX review of this app, task by task and screen by screen. Use when the person asks to run the UX Check, a UX review, or wants to know where people might get stuck. Reads the project, changes nothing, and writes a plain-language report with fix prompts.",
-  "allowed-tools: Read, Grep, Glob",
   "disallowed-tools: Edit, NotebookEdit, Bash, WebFetch, WebSearch",
   "---",
 ].join("\n");
